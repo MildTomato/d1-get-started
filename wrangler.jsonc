@@ -6,7 +6,10 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "d1-get-started",
 	"main": "src/index.ts",
-	"compatibility_date": "2025-04-30",
+	"compatibility_date": "2025-09-01",
+	"vars": {
+		"PROD_GREETING": "hello production, from the file"
+	},
 	"observability": {
 		"enabled": true
 	},
@@ -19,9 +22,18 @@
   ],
 	"previews": {
 		"vars": {
-			"GREETING": "hello from main's wrangler.jsonc",
-			"FROM_MAIN_CODE": "set in main's wrangler.jsonc"
-		}
+			"GREETING": "from settings-test branch",
+			"FROM_MAIN_CODE": "set in main's wrangler.jsonc",
+			"BRANCH_ONLY": "only on settings-test"
+		},
+		"observability": {
+			"enabled": true,
+			"logs": { "head_sampling_rate": 0.25 },
+			"traces": { "enabled": true }
+		},
+		"placement": { "mode": "smart" },
+		"ai": { "binding": "AI" },
+		"version_metadata": { "binding": "VERSION" }
 	}
 	/**
 	 * Smart Placement
