@@ -10,6 +10,12 @@
 	"observability": {
 		"enabled": true
 	},
+	"previews": {
+		"vars": {
+			"APP_NAME": "d1-get-started",
+			"GREETING": "hello from git"
+		}
+	},
 	"d1_databases": [
     {
       "binding": "DB",
