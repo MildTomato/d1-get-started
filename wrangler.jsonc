@@ -31,7 +31,6 @@
 			"logs": { "head_sampling_rate": 0.25 },
 			"traces": { "enabled": true }
 		},
-		"limits": { "cpu_ms": 50 },
 		"placement": { "mode": "smart" },
 		"ai": { "binding": "AI" },
 		"version_metadata": { "binding": "VERSION" }
