@@ -16,7 +16,13 @@
       "database_name": "d1-get-started-d1",
       "database_id": "4b7c47a2-f4ab-45f6-855e-55bcc3502506"
     }
-  ]
+  ],
+	"previews": {
+		"vars": {
+			"GREETING": "hello from main's wrangler.jsonc",
+			"FROM_MAIN_CODE": "set in main's wrangler.jsonc"
+		}
+	}
 	/**
 	 * Smart Placement
 	 * Docs: https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
